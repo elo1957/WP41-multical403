@@ -1,5 +1,11 @@
-# ESP-MQTT sample application
-(See the README.md file in the upper level 'examples' directory for more information about examples.)
+# Esp32 firmware to interface a multical403 flow-meter used to reciculate water into the 4 m Rockflow downspout
+
+Datasheets: for the multical 403, the modbus to Rs485 interface attached here
+
+the procol uses CRC check and the drivers for that is also included in main. The program here fetch data from multical and publish them into thingspeak.com
+
+For setting up the project see below - and when created then overwrite all the given tempalte/example code with the code in the app_main.c file
+
 
 This example connects to the broker URI selected using `idf.py menuconfig` (using mqtt tcp transport) and as a demonstration subscribes/unsubscribes and send a message on certain topic.
 (Please note that the public broker is maintained by the community so may not be always available, for details please see this [disclaimer](https://iot.eclipse.org/getting-started/#sandboxes))
